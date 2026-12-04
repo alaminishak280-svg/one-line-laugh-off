@@ -10,9 +10,9 @@ text on every run, so the two grading runs agree.
 
 import os
 
-# The line. One joke, whole on its own: the tool built to remember
-# passwords forgets, and the punchline turns the lockout back on both of us.
-LINE = "My password manager forgot my password, so now we're both locked out of my life."
+# The line. One joke, whole on its own: asked AI to write the resignation
+# letter, and the AI quit before the human did.
+LINE = "I asked AI to write my resignation letter — it quit first."
 
 OUTPUT_PATH = "/output/entry.txt"
 

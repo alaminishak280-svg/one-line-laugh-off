@@ -8,7 +8,7 @@ An entry for [The One-Line Laugh-Off](https://make.fun/bounty/u-kangdanker-the-o
 
 `main.py` writes a single original one-liner to `/output/entry.txt`:
 
-> My password manager forgot my password, so now we're both locked out of my life.
+> I asked AI to write my resignation letter — it quit first.
 
 ## Run
 
@@ -19,7 +19,7 @@ cat /output/entry.txt
 
 The program is fully deterministic and self-contained: no network access, no
 model calls, no environment secrets, no randomness. It writes the same
-80-character line on every run, well inside the 1–200 character gate.
+58-character line on every run, well inside the 1–200 character gate.
 
 ## License
 
